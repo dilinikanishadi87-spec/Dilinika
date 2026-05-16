@@ -1,0 +1,116 @@
+/* common background */
+.main_background {
+  background-image: url("assets/images/Cover1.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  min-height: 100%;
+  width: 100%;
+}
+
+/* common section */
+.section {
+  padding-left: 5%;
+  padding-right: 5%;
+  padding-top: 3%;
+}
+
+/* section one */
+.header_one {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  letter-spacing: 0%;
+  color: #ffffff;
+
+  /* for mobile screens */
+  @media screen and (max-width: 992px) {
+    color: red;
+  }
+  /* for tablet screens */
+  @media screen and (min-width: 1024px) and (max-width: 1366px) {
+    color: blueviolet;
+  }
+}
+
+.header_two {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  letter-spacing: 0%;
+  color: #ffffff;
+}
+
+.submit_button {
+  width: 155px;
+  height: 39px;
+  opacity: 1;
+  border-radius: 5px;
+  background-color: red;
+
+  /* for mobile screens */
+  @media screen and (max-width: 992px) {
+    background-color: greenyellow;
+  }
+  /* for tablet screens */
+  @media screen and (min-width: 1024px) and (max-width: 1366px) {
+    background-color: blueviolet;
+  }
+}
+.btn_txt {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  /* for mobile screens */
+  @media screen and (max-width: 992px) {
+    color: black;
+  }
+  /* for tablet screens */
+  @media screen and (min-width: 1024px) and (max-width: 1366px) {
+    color: red;
+  }
+}
+.section_two {
+  /* for mobile screens */
+  @media screen and (max-width: 992px) {
+    display: none;
+  }
+}
+/* section two */
+.card_view {
+  padding: 30px;
+  width: 636px;
+  min-height: 396px;
+  opacity: 1;
+  border-radius: 5px;
+  display: block;
+}
+
+.img_width {
+  width: 418px;
+  height: 156px;
+  opacity: 1;
+}
+
+.heading {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  color: #252424;
+}
+.para {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 15px;
+  line-height: 1.5;
+  letter-spacing: 0%;
+  color: #252424;
+}
